@@ -1,0 +1,82 @@
+body {
+margin: 0;
+font-family: 'Poppins' sans-serif;
+color: #333;
+background-color: #fff;
+text-align: center;
+}
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+.user-gird img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 10px;
+}
+.hero-content {
+    max-width: 500px;
+}
+.hero-content h1 {
+    font-size: 40px;
+    color: #1f1f4b;
+}
+.hero-content p {
+    color: #666;
+    font-size: 16px;
+}
+.buttons { 
+    margin-top: 20px;
+}
+.btn {
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 600;
+    margin: 0 10px;
+}
+.download {
+    background-color: #4fc3a1;
+    color: #fff;
+}
+.section {
+    padding: 80px 20px;
+}
+.step {
+    font-size: 24px;
+    background-color: #eaeaea;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    margin: 0 auto 40px;
+}
+.section-images img {
+width: 250px;
+border-radius: 15px;
+margin: 10px;
+}
+.section-text {
+    max-width: 700px;
+    margin: 0 auto;
+}
+.section-text h3 {
+    color: #4fc3a1;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.section-text h2 {
+    color: #1f1f4b;
+}
+.blue {
+    background-color: #3c8d93;
+    color: #fff;
+    padding: 80px 20px;
+}
+.blue.btn.download {
+    background-color: #fff;
+    color: #3c8d93;
+}
